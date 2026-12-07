@@ -90,6 +90,21 @@
           <h3 class="profile__name">Raisya Aleena Zahra</h3>
           <p class="profile__sub">Putri dari</p>
           <p class="profile__parents">Bapak Rangga Arsy Prawira<br><span>&amp;</span><br>Ibu Siti Fauziah Indriani</p>
+
+          <dl class="birth">
+            <div class="birth__item">
+              <dt>Lahir</dt>
+              <dd>03 November 2026</dd>
+            </div>
+            <div class="birth__item">
+              <dt>Berat</dt>
+              <dd>3,2 kg</dd>
+            </div>
+            <div class="birth__item">
+              <dt>Panjang</dt>
+              <dd>52 cm</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
@@ -211,8 +226,38 @@
       </div>
     </section>
 
+    <!-- ============ AMPLOP DIGITAL ============ -->
+    <section class="section" id="hadiah">
+      <div class="container container--narrow">
+        <header class="section__head center reveal">
+          <p class="eyebrow">Tanda Kasih</p>
+          <h2 class="title">Amplop Digital</h2>
+          <p class="muted">Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Namun apabila Anda ingin memberikan tanda kasih, dapat melalui rekening berikut.</p>
+        </header>
+
+        <div class="bank reveal">
+          <div class="bank__top">
+            <span class="bank__name">BANK BRI</span>
+            <span class="bank__chip" aria-hidden="true"></span>
+          </div>
+          <p class="bank__label">Nomor Rekening</p>
+          <p class="bank__number" id="bankNumber">0538 0110 4754 508</p>
+          <div class="bank__bottom">
+            <div>
+              <p class="bank__label">Atas Nama</p>
+              <p class="bank__holder">Rangga Arsy Prawira</p>
+            </div>
+            <button class="bank__copy" type="button" data-copy="053801104754508">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 011-1h10"/></svg>
+              <span>Salin</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ PENUTUP ============ -->
-    <section class="section closing" id="penutup">
+    <section class="section section--sand closing" id="penutup">
       <div class="container container--narrow center reveal">
         <p class="lead">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
         <p class="closing__arabic" lang="ar" dir="rtl">جَزَاكُمُ اللهُ خَيْرًا</p>
@@ -234,6 +279,7 @@
     <a href="#putri" data-nav><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg><span>Putri</span></a>
     <a href="#acara" data-nav><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z"/></svg><span>Acara</span></a>
     <a href="#rsvp" data-nav><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 01-13.5 7.8L3 21l1.2-4.5A9 9 0 1121 12z"/></svg><span>Ucapan</span></a>
+    <a href="#hadiah" data-nav><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v9a1 1 0 01-1 1H5a1 1 0 01-1-1zM3 7h18v4H3zM12 7v14M12 7S10.5 3 8 3.5 7 7 12 7zM12 7s1.5-4 4-3.5S17 7 12 7z"/></svg><span>Hadiah</span></a>
   </nav>
 
   <button class="music" id="musicBtn" type="button" aria-label="Putar / jeda musik" hidden>

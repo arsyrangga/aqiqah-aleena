@@ -11,7 +11,7 @@
     end: '2026-12-12T16:00:00+07:00',          // perkiraan, untuk kalender saja
     location: 'Jl. Kemiri Jaya 2 No. 66, RT 03/RW 01, Beji, Depok 16421',
     whatsapp: '6289673494895',                 // nomor tuan rumah untuk RSVP
-    music: ''                                  // isi path mp3 (mis. 'assets/musik.mp3') untuk mengaktifkan musik
+    music: 'assets/music.mp3'                  // kosongkan ('') untuk mematikan musik
   };
 
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
@@ -154,6 +154,30 @@
     const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(lines.join('\n'))}`;
     window.open(url, '_blank', 'noopener');
     showToast('Membuka WhatsApp…');
+  });
+
+  /* ---------- Salin nomor rekening ---------- */
+  $$('[data-copy]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const text = btn.dataset.copy;
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch (err) {
+        const tmp = document.createElement('textarea');
+        tmp.value = text;
+        tmp.setAttribute('readonly', '');
+        tmp.style.position = 'fixed';
+        tmp.style.opacity = '0';
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand('copy');
+        tmp.remove();
+      }
+      const label = btn.querySelector('span');
+      label.textContent = 'Tersalin';
+      showToast('Nomor rekening disalin');
+      setTimeout(() => { label.textContent = 'Salin'; }, 2000);
+    });
   });
 
   /* ---------- Toast ---------- */
